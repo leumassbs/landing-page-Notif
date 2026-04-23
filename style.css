@@ -571,7 +571,7 @@ body {
 /* ── FOOTER ── */
 .footer {
   border-top: 1px solid var(--border);
-  padding: 2.5rem 2rem;
+  padding: 0.0rem 0.1rem;
   text-align: center;
   background: var(--bg-white);
 }
@@ -581,11 +581,11 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.1rem;
 }
 .footer-logo { margin-bottom: 0.25rem; }
 .logo-img {
-  height: 36px;
+  height: 32px;
   width: auto;
   display: block;
   /* a logo tem fundo navy, igual ao header — perfeito */
@@ -597,6 +597,46 @@ body {
 .logo-svg-dark { height: 28px; }
 .footer-sub { font-size: 0.82rem; color: var(--text-muted); max-width: 400px; }
 .footer-copy { font-size: 0.75rem; color: rgba(29,53,87,0.3); }
+
+/* ===== SOCIAL FOOTER ===== */
+.footer-socials {
+  margin: 1.5rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem; 
+  flex-wrap: wrap; 
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-btn:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+}
+
+.social-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Cores das Redes */
+.whatsapp {
+  color: #25D366; 
+}
+
+.instagram {
+  color: #E1306C;
+}
+
 
 /* ── ANIMATIONS ── */
 @keyframes fadeUp {
